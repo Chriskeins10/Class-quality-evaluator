@@ -1,0 +1,14 @@
+.env
+.venv/
+.streamlit/secrets.toml
+__pycache__/
+*.mp4
+*.mov
+*.m4v
+*.webm
+*.mkv
+*.avi
+*.mp3
+*.wav
+*.m4a
+*.vtt
